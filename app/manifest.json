@@ -1,0 +1,10 @@
+{
+  "name": "Yalla Solutions",
+  "short_name": "Yalla",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#142238",
+  "theme_color": "#142238",
+  "description": "Pilotage Yalla Solutions.",
+  "prefer_related_applications": false
+}
