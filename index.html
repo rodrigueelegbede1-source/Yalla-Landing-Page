@@ -172,7 +172,7 @@
             <svg class="map__svg" viewBox="0 0 320 300" fill="none" role="img" aria-label="Simulation d’un itinéraire de livraison entre deux points du réseau" preserveAspectRatio="xMidYMid slice">
               <defs>
                 <linearGradient id="lagoon" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0%" stop-color="#45405F"/><stop offset="100%" stop-color="#1C183E"/>
+                  <stop offset="0%" stop-color="var(--navy-500)"/><stop offset="100%" stop-color="var(--site-bg)"/>
                 </linearGradient>
                 <radialGradient id="sweep" cx="50%" cy="50%" r="50%">
                   <stop offset="60%" stop-color="#FFC83D" stop-opacity="0"/>
@@ -180,30 +180,30 @@
                 </radialGradient>
               </defs>
 
-              <rect width="320" height="300" fill="#0E0B2E"/>
+              <rect width="320" height="300" fill="var(--site-bg)"/>
               <!-- blocks -->
               <g opacity=".5">
-                <rect x="14" y="18" width="78" height="54" rx="5" fill="#1C183E"/>
-                <rect x="106" y="10" width="96" height="66" rx="5" fill="#1C183E"/>
-                <rect x="216" y="24" width="90" height="48" rx="5" fill="#1C183E"/>
-                <rect x="10" y="92" width="66" height="80" rx="5" fill="#1C183E"/>
-                <rect x="92" y="96" width="112" height="72" rx="5" fill="#1C183E"/>
-                <rect x="220" y="90" width="86" height="82" rx="5" fill="#1C183E"/>
-                <rect x="18" y="192" width="94" height="60" rx="5" fill="#1C183E"/>
-                <rect x="128" y="188" width="76" height="70" rx="5" fill="#1C183E"/>
-                <rect x="218" y="192" width="88" height="56" rx="5" fill="#1C183E"/>
+                <rect x="14" y="18" width="78" height="54" rx="5" fill="var(--navy-600)"/>
+                <rect x="106" y="10" width="96" height="66" rx="5" fill="var(--navy-600)"/>
+                <rect x="216" y="24" width="90" height="48" rx="5" fill="var(--navy-600)"/>
+                <rect x="10" y="92" width="66" height="80" rx="5" fill="var(--navy-600)"/>
+                <rect x="92" y="96" width="112" height="72" rx="5" fill="var(--navy-600)"/>
+                <rect x="220" y="90" width="86" height="82" rx="5" fill="var(--navy-600)"/>
+                <rect x="18" y="192" width="94" height="60" rx="5" fill="var(--navy-600)"/>
+                <rect x="128" y="188" width="76" height="70" rx="5" fill="var(--navy-600)"/>
+                <rect x="218" y="192" width="88" height="56" rx="5" fill="var(--navy-600)"/>
               </g>
               <!-- lagoon -->
               <path d="M-10 268c50-6 78 14 126 8s78-30 126-22 96 4 96 4v52H-10Z" fill="url(#lagoon)"/>
               <!-- roads -->
-              <g stroke="#45405F" stroke-width="2.2" opacity=".85">
+              <g stroke="var(--navy-500)" stroke-width="2.2" opacity=".85">
                 <path d="M0 84h320M0 180h320M84 0v300M210 0v300"/>
               </g>
               <g stroke="#FFC83D" stroke-width="1.1" opacity=".18">
                 <path d="M0 84h320M84 0v300"/>
               </g>
               <!-- courier route -->
-              <path id="route" d="M84 180 L84 120 L210 120 L210 60" stroke="#FFC83D" stroke-width="2.4" stroke-dasharray="6 7" opacity=".65" stroke-linecap="round"/>
+              <path id="route" d="M84 180 L84 120 L210 120 L210 60" stroke="#FFC83D" stroke-width="2.4" stroke-dasharray="6 7" stroke-linecap="round"/>
               <circle r="26" fill="url(#sweep)" class="map__sweep" cx="160" cy="150"/>
             </svg>
 
