@@ -337,7 +337,7 @@ body.is-locked{ overflow:hidden; }
 }
 .device__screen{
   position:relative; width:100%; height:100%;
-  background:var(--site-bg); border-radius:34px; overflow:hidden;
+  background:#0E0B2E; border-radius:34px; overflow:hidden;
   display:flex; flex-direction:column;
 }
 .js .reveal-device{
@@ -353,7 +353,7 @@ body.is-locked{ overflow:hidden; }
 .scr-live{
   display:inline-flex; align-items:center; gap:5px;
   font-family:var(--ff-mono); font-size:9px; letter-spacing:.1em;
-  color:var(--champagne); padding:3px 8px; border-radius:100px; background:var(--site-bg);
+  color:var(--champagne); padding:3px 8px; border-radius:100px; background:rgba(255,200,61,.12);
 }
 .scr-live i{ width:5px; height:5px; border-radius:50%; background:var(--champagne); animation:blink 1.6s steps(1) infinite; }
 @keyframes blink{ 0%,49%{opacity:1} 50%,100%{opacity:.15} }
@@ -375,7 +375,7 @@ body.is-locked{ overflow:hidden; }
 }
 .pin i{
   position:absolute; inset:0; border-radius:50%; display:block;
-  border:2px solid var(--cream);
+  border:2px solid var(--navy-900);
 }
 .pin::before{
   content:""; position:absolute; inset:-6px; border-radius:50%;
@@ -412,7 +412,7 @@ body.is-locked{ overflow:hidden; }
   display:inline-flex; align-items:center; gap:6px;
   font-size:8.5px; color:var(--cream);
   padding:5px 9px; border-radius:100px;
-  background:var(--site-bg); backdrop-filter:blur(8px);
+  background:rgba(9,7,31,.78); backdrop-filter:blur(8px);
   border:1px solid rgba(255,255,255,.12);
 }
 .map__badge-dot{ width:5px; height:5px; border-radius:50%; background:var(--alert); animation:blink 1.4s steps(1) infinite; }
@@ -424,7 +424,7 @@ body.is-locked{ overflow:hidden; }
 .feed-item{
   display:flex; align-items:center; gap:9px;
   padding:9px 10px; border-radius:12px;
-  background:var(--site-bg); border:1px solid rgba(255,255,255,.25);
+  background:rgba(247,248,250,.055); border:1px solid rgba(255,255,255,.07);
   animation:feed-in .6s var(--ease) both;
 }
 @keyframes feed-in{ from{ opacity:0; transform:translateY(-14px) scale(.96) } to{ opacity:1; transform:none } }
