@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Yalla Solutions — Le tableau de bord terrain de la distribution</title>
+<title>Yalla — Le tableau de bord terrain de la distribution</title>
 <meta name="description" content="Yalla relie le catalogue digital des revendeurs d'Abidjan au bon distributeur. Suivez les ruptures de votre réseau, du signalement jusqu'à la livraison.">
-<meta name="theme-color" content="#142238">
-<meta property="og:title" content="Yalla Solutions — Le tableau de bord terrain de la distribution">
+<meta name="theme-color" content="#0E0B2E">
+<meta property="og:title" content="Yalla — Le tableau de bord terrain de la distribution">
 <meta property="og:description" content="Pour les directions commerciales : visibilité sur les ruptures du réseau et suivi des demandes, de la boutique à la livraison.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_CI">
-<meta property="og:site_name" content="Yalla Solutions">
+<meta property="og:site_name" content="Yalla">
   <link rel="canonical" href="https://yalla.ci/">
   <meta property="og:url" content="https://yalla.ci/">
   <meta property="og:image" content="https://yalla.ci/apercu-social.jpg">
@@ -26,7 +26,7 @@
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "Yalla Solutions",
+  "name": "Yalla",
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "iOS, Android",
   "inLanguage": "fr",
@@ -35,8 +35,9 @@
   "featureList": [
     "Géolocalisation des livreurs en temps réel",
     "Signalement de rupture de stock ciblé par catalogue",
-    "Tableau de bord commercial du réseau et suivi des demandes",
-    "Caisse enregistreuse facultative en préparation"
+    "Tableaux de bord avec graphiques du réseau sur 7 ou 30 jours",
+    "Livraison déclarée par le livreur et confirmée par la boutique",
+    "Caisse facultative pour les ventes en espèces"
   ]
 }
 </script>
@@ -45,7 +46,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;450;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="site-support.css">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" href="favicon.png">
   <script defer src="consent.js"></script>
 </head>
 <body>
@@ -56,8 +57,8 @@
 <!-- ══════════════════════════ NAV ══════════════════════════ -->
 <header class="nav" id="nav">
   <div class="nav__inner">
-    <a class="logo" href="/" aria-label="Yalla Solutions, accueil">
-      <img class="logo__image" src="assets/yalla-solutions-logo.png" width="1585" height="345" alt="Yalla Solutions — By elegson technology">
+    <a class="logo" href="/" aria-label="Yalla, accueil">
+      <img class="logo__image" src="assets/yalla-logo.png" width="1525" height="540" alt="Yalla">
     </a>
 
     <nav class="nav__links" aria-label="Navigation principale">
@@ -171,38 +172,38 @@
             <svg class="map__svg" viewBox="0 0 320 300" fill="none" role="img" aria-label="Simulation d’un itinéraire de livraison entre deux points du réseau" preserveAspectRatio="xMidYMid slice">
               <defs>
                 <linearGradient id="lagoon" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0%" stop-color="#24415C"/><stop offset="100%" stop-color="#162A42"/>
+                  <stop offset="0%" stop-color="#45405F"/><stop offset="100%" stop-color="#1C183E"/>
                 </linearGradient>
                 <radialGradient id="sweep" cx="50%" cy="50%" r="50%">
-                  <stop offset="60%" stop-color="#D8B982" stop-opacity="0"/>
-                  <stop offset="100%" stop-color="#D8B982" stop-opacity=".22"/>
+                  <stop offset="60%" stop-color="#FFC83D" stop-opacity="0"/>
+                  <stop offset="100%" stop-color="#FFC83D" stop-opacity=".22"/>
                 </radialGradient>
               </defs>
 
-              <rect width="320" height="300" fill="#142238"/>
+              <rect width="320" height="300" fill="#0E0B2E"/>
               <!-- blocks -->
               <g opacity=".5">
-                <rect x="14" y="18" width="78" height="54" rx="5" fill="#20344F"/>
-                <rect x="106" y="10" width="96" height="66" rx="5" fill="#20344F"/>
-                <rect x="216" y="24" width="90" height="48" rx="5" fill="#20344F"/>
-                <rect x="10" y="92" width="66" height="80" rx="5" fill="#20344F"/>
-                <rect x="92" y="96" width="112" height="72" rx="5" fill="#20344F"/>
-                <rect x="220" y="90" width="86" height="82" rx="5" fill="#20344F"/>
-                <rect x="18" y="192" width="94" height="60" rx="5" fill="#20344F"/>
-                <rect x="128" y="188" width="76" height="70" rx="5" fill="#20344F"/>
-                <rect x="218" y="192" width="88" height="56" rx="5" fill="#20344F"/>
+                <rect x="14" y="18" width="78" height="54" rx="5" fill="#1C183E"/>
+                <rect x="106" y="10" width="96" height="66" rx="5" fill="#1C183E"/>
+                <rect x="216" y="24" width="90" height="48" rx="5" fill="#1C183E"/>
+                <rect x="10" y="92" width="66" height="80" rx="5" fill="#1C183E"/>
+                <rect x="92" y="96" width="112" height="72" rx="5" fill="#1C183E"/>
+                <rect x="220" y="90" width="86" height="82" rx="5" fill="#1C183E"/>
+                <rect x="18" y="192" width="94" height="60" rx="5" fill="#1C183E"/>
+                <rect x="128" y="188" width="76" height="70" rx="5" fill="#1C183E"/>
+                <rect x="218" y="192" width="88" height="56" rx="5" fill="#1C183E"/>
               </g>
               <!-- lagoon -->
               <path d="M-10 268c50-6 78 14 126 8s78-30 126-22 96 4 96 4v52H-10Z" fill="url(#lagoon)"/>
               <!-- roads -->
-              <g stroke="#3B5471" stroke-width="2.2" opacity=".85">
+              <g stroke="#45405F" stroke-width="2.2" opacity=".85">
                 <path d="M0 84h320M0 180h320M84 0v300M210 0v300"/>
               </g>
-              <g stroke="#D8B982" stroke-width="1.1" opacity=".18">
+              <g stroke="#FFC83D" stroke-width="1.1" opacity=".18">
                 <path d="M0 84h320M84 0v300"/>
               </g>
               <!-- courier route -->
-              <path id="route" d="M84 180 L84 120 L210 120 L210 60" stroke="#D8B982" stroke-width="2.4" stroke-dasharray="6 7" opacity=".65" stroke-linecap="round"/>
+              <path id="route" d="M84 180 L84 120 L210 120 L210 60" stroke="#FFC83D" stroke-width="2.4" stroke-dasharray="6 7" opacity=".65" stroke-linecap="round"/>
               <circle r="26" fill="url(#sweep)" class="map__sweep" cx="160" cy="150"/>
             </svg>
 
@@ -299,9 +300,9 @@
         <path id="stepsPath" d="M110 60 C 300 -20, 380 140, 600 60 S 900 -20, 1090 60" stroke="url(#lineGrad)" stroke-width="2" stroke-linecap="round"/>
         <defs>
           <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stop-color="#D8B982" stop-opacity=".2"/>
-            <stop offset="50%" stop-color="#D8B982" stop-opacity=".9"/>
-            <stop offset="100%" stop-color="#D8B982" stop-opacity=".2"/>
+            <stop offset="0%" stop-color="#FFC83D" stop-opacity=".2"/>
+            <stop offset="50%" stop-color="#FFC83D" stop-opacity=".9"/>
+            <stop offset="100%" stop-color="#FFC83D" stop-opacity=".2"/>
           </linearGradient>
         </defs>
       </svg>
@@ -317,7 +318,7 @@
             </svg>
           </div>
           <h3>Le point de vente signale</h3>
-          <p>Un produit manque en rayon&nbsp;? Le gérant signale la rupture. Une caisse facultative est en préparation pour les boutiques qui souhaitent l'utiliser.</p>
+          <p>Un produit manque en rayon&nbsp;? Le gérant signale la rupture. La boutique peut aussi activer une caisse facultative pour enregistrer ses ventes en espèces.</p>
           <span class="step__meta mono">SIGNALEMENT · POSITION JOINTE</span>
         </li>
 
@@ -345,7 +346,7 @@
             </svg>
           </div>
           <h3>Le livreur réapprovisionne</h3>
-          <p>Le distributeur affecte un livreur, qui peut contacter la boutique et préparer son trajet. La confirmation de livraison et le paiement mobile ne sont pas encore disponibles dans l'application.</p>
+          <p>Le livreur déclare la livraison, puis la boutique confirme sa réception. La demande n'est clôturée qu'après les deux confirmations, sans clôture automatique. Le paiement mobile reste indisponible.</p>
           <span class="step__meta mono">AFFECTATION · CONTACT BOUTIQUE</span>
         </li>
       </ol>
@@ -484,7 +485,7 @@
         </div>
         <ul class="card__list">
           <li>Signalement de rupture instantané</li>
-          <li>Caisse facultative en préparation</li>
+          <li>Caisse facultative pour les ventes en espèces</li>
           <li>Catalogue global des fabricants</li>
           <li>Notifications, enquêtes et sondages</li>
         </ul>
@@ -655,11 +656,7 @@
     </div>
     <div class="cta__deco" aria-hidden="true">
       <div class="cta__ring"></div><div class="cta__ring"></div><div class="cta__ring"></div>
-      <svg viewBox="0 0 40 40" fill="none" class="cta__mark">
-        <path d="M9 10h6.2l9.5 19.5" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
-        <rect x="20.5" y="6.5" width="13" height="13" rx="1.6" fill="currentColor" transform="rotate(-19 27 13)"/>
-        <circle cx="17.5" cy="31.5" r="4.2" fill="currentColor"/>
-      </svg>
+      <img src="favicon.png" class="cta__mark" width="88" height="88" alt="" loading="lazy">
     </div>
   </div>
 </section>
@@ -672,8 +669,8 @@
     <div class="footer__grid">
 
       <div class="footer__brand">
-        <a class="logo logo--lg" href="/" aria-label="Yalla Solutions, accueil">
-          <img class="logo__image" src="assets/yalla-solutions-logo.png" width="1585" height="345" alt="Yalla Solutions — By elegson technology" loading="lazy">
+        <a class="logo logo--lg" href="/" aria-label="Yalla, accueil">
+          <img class="logo__image" src="assets/yalla-logo.png" width="1525" height="540" alt="Yalla" loading="lazy">
         </a>
         <p class="footer__tag">La distribution de proximité, en temps réel.<br>Abidjan, Côte d'Ivoire.</p>
       </div>
