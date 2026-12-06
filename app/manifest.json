@@ -3,7 +3,7 @@
   "short_name": "Yalla",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#0E0B2E",
+  "background_color": "#3D2BFF",
   "theme_color": "#3D2BFF",
   "description": "Pilotage Yalla.",
   "icons": [
