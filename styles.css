@@ -455,9 +455,9 @@ body.is-locked{ overflow:hidden; }
 
 /* ═══════════════════ TICKER ═══════════════════ */
 .ticker{
-  background:var(--site-bg); color:var(--cream);
+  background:var(--champagne); color:var(--ink);
   padding:15px 0; overflow:hidden;
-  border-block:1px solid rgba(255,255,255,.2);
+  border-block:1px solid rgba(0,0,0,.08);
   position:relative; z-index:3;
 }
 .ticker__track{ display:flex; width:max-content; animation:marquee 65s linear infinite; }
@@ -465,7 +465,7 @@ body.is-locked{ overflow:hidden; }
 .ticker__set{ display:flex; align-items:center; flex:none; }
 .ticker__set span{ font-size:11.5px; padding:0 20px; white-space:nowrap; }
 .ticker__set span b{ font-weight:600; opacity:1; }
-.ticker__set i{ width:6px; height:6px; border-radius:50%; background:var(--cream); opacity:.3; flex:none; }
+.ticker__set i{ width:6px; height:6px; border-radius:50%; background:var(--ink); opacity:.3; flex:none; }
 @keyframes marquee{ to{ transform:translateX(-50%) } }
 
 /* ═══════════════════ STATS ═══════════════════ */
