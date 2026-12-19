@@ -4,6 +4,38 @@
   "outputDirectory": ".",
   "cleanUrls": false,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/contact",
+      "destination": "/contact.html",
+      "permanent": false
+    },
+    {
+      "source": "/faq",
+      "destination": "/faq.html",
+      "permanent": false
+    },
+    {
+      "source": "/connexion",
+      "destination": "/connexion.html",
+      "permanent": false
+    },
+    {
+      "source": "/confidentialite",
+      "destination": "/confidentialite.html",
+      "permanent": false
+    },
+    {
+      "source": "/conditions-generales",
+      "destination": "/conditions-generales.html",
+      "permanent": false
+    },
+    {
+      "source": "/application",
+      "destination": "/app/",
+      "permanent": false
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
